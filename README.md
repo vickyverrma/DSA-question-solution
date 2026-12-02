@@ -85,6 +85,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0876-middle-of-the-linked-list](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Math
 |  |
