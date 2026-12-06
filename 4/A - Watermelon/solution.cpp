@@ -2,13 +2,21 @@
 using namespace std;
  
 int main() {
-    int w;
-    cin >> w;
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
  
-    if (w % 2 == 0 && w > 2)
-    cout <<"YES";
-    else
-    cout <<"NO";
- 
+    int t = 1;
+    // cin >> t;
+    for(int i = 0; i<t; i++)
+    {
+        int w;
+        cin>>w;
+        if(w%2 == 0 && w>2)
+        {
+            cout<<"YES";
+        }else{
+            cout<<"NO";
+        }
+    }
     return 0;
 }
