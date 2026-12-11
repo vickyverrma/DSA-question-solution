@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 4 | 6 |
+| 5 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [brute force](#brute-force) (1)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (3)
@@ -20,6 +21,12 @@
 - [strings](#strings) (1)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
 ### brute force
 
