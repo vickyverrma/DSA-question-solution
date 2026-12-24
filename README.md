@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 17 | 8 |
+| 18 | 8 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [brute force](#brute-force) (6)
 - [greedy](#greedy) (3)
 - [implementation](#implementation) (8)
@@ -29,6 +29,7 @@
 |---|---------|------------|----------|
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### brute force
 
