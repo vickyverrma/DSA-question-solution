@@ -6,19 +6,19 @@
 
 | Total Problems | Topics |
 |---|---|
-| 27 | 10 |
+| 29 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [brute force](#brute-force) (8)
 - [constructive algorithms](#constructive-algorithms) (2)
 - [games](#games) (1)
 - [greedy](#greedy) (6)
 - [implementation](#implementation) (11)
-- [math](#math) (7)
+- [math](#math) (8)
 - [number theory](#number-theory) (2)
 - [sortings](#sortings) (3)
 - [strings](#strings) (5)
@@ -30,6 +30,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
@@ -93,6 +94,7 @@
 | 1A | [Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/1/A%20-%20Theatre%20Square/solution.cpp) |
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 | 758A | [Holiday Of Equality](https://codeforces.com/contest/758/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/758/A%20-%20Holiday%20Of%20Equality/solution.cpp) |
+| 1374A | [Required Remainder](https://codeforces.com/contest/1374/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/1374/A%20-%20Required%20Remainder/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/1901/A%20-%20Line%20Trip/solution.cpp) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Vickykumarverma1/DSA-question-solution/blob/HEAD/2290/A%20-%20Three%20Piles/solution.cpp) |
