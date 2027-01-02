@@ -134,6 +134,7 @@
 ## Array
 |  |
 | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0912-sort-an-array](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
@@ -163,4 +164,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0912-sort-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/Vickykumarverma1/DSA-question-solution/tree/master/0540-single-element-in-a-sorted-array) |
 <!---LeetCode Topics End-->
